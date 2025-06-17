@@ -1,0 +1,1 @@
+[[Getting Started|https://github.com/OliverHesse/EasyGui/wiki/EasyGui-Getting-started]]
