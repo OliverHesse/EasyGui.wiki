@@ -26,7 +26,27 @@ this lets it and all its children access it for things like events
 
 and to make sure it actualy renders we make sure to ```addView(view)``` 
 
-### **and boom you have your first GUI!** i know its not exciting now but its just the begining
+now lets add a child. i feel like adding a button in the middle of the screen
+
+```
+ public TestScreen(Component title) {
+        //previous code
+
+        ColorButton button = new ColorButton(this,view.getWidth()/2,view.getHeight()/2,200,40);
+        button.addChild(new Label.Builder()
+                .screen(this)
+                .text( Component.literal("Some random text. cool right?"))
+                .x(button.getWidth()/2)
+                .y(button.getHeight()/2)
+                .centered(true)
+                .build());
+        view.addChild(button);
+}
+```
+you probably noticed we also added a label. this is just a nice wrapper around displaying text to make life a bit easier.<br>
+but it is not mandatory for displaying text if it is to restrictive for you
+
+**and boom you have your first GUI!** i know its not exciting now but its just the begining
 
 View options
 -
@@ -41,5 +61,34 @@ lets use the above example. but instead of our customScale at 2 the users GUI sc
 
 now all Elements in this mod library have a custom scale option. importantly an elements custom scale does not affect its own position. only that of its children. but it does effect its size. so for the button from before. if we instead set its own custom scale to 2 its coordinates would stay the same whilst it enlarges to 32x32.
 
+Only views have the ```useMinecraftScale``` option. so if the view scales with it so do the children.
+
+
+## Events
+this will only be a short introduction. for a list of all events and what they do go [[here|https://github.com/OliverHesse/EasyGui/wiki/Events]]
+
+the way events work here are abit differnt than you may be used to.<br>
+to register for an event all you need to do is implement its interface. yep its that simple.<br>
+for example i want my button to listen to the click event. so i just implement Clickable and get an onClick function to use.
+
+```
+public abstract class AbstractButton extends SquareRenderable implements Clickable{
+
+    @Override
+    public void onClick(double mouseX, double mouseY, int button,boolean clicked) {
+        //code here
+    }
+}
+```
+
+there are lots of different events, but there are also a special type of event called Complex events.<br>
+these are events that require other events to work
+
+take a draggable button for example. i could just listen to the drag event by itself. but that can cause problems with maintaining state since there is no Stop Drag event
+
+so to remedy this there is the complex event Draggable. which listens to mouseClicked. mouseReleased and Dragged.<br>
+the only function you need to overide is ```onDrag()```,```isDragged()``` and ```setDragged()```.<br>
+the complex event will then handle the mouse clicks for you
+there are more examples but they are all coverd in Events
 
 
