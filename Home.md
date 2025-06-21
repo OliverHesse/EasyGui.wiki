@@ -11,7 +11,7 @@ but i recomend using the easy gui versions if you are using this library since o
 the 2 options you have for screens are EasyGuiBaseScreen and EasyGuiContainerScreen.
 
 to start building your gui we will first visit the constroctur<br>
-```
+``` java
  public TestScreen(Component title) {
         super(title);
         View view = new View(this,0,0);
@@ -30,7 +30,7 @@ and to make sure it actualy renders we make sure to ```addView(view)```
 
 now lets add a child. i feel like adding a button in the middle of the screen
 
-```
+``` java
  public TestScreen(Component title) {
         //previous code
 
@@ -73,7 +73,7 @@ the way events work here are abit differnt than you may be used to.<br>
 to register for an event all you need to do is implement its interface. yep its that simple.<br>
 for example i want my button to listen to the click event. so i just implement Clickable and get an onClick function to use.
 
-```
+``` java
 public abstract class AbstractButton extends SquareRenderable implements Clickable{
 
     @Override
