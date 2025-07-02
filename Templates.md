@@ -381,24 +381,4 @@ these properties and actions are available to any element the extends Texture Bu
 
 ### Complex Properties
 
-#### Textures
-```json
-"{texture_key}":{
-   "file" : "{mod_id}:{path}",
-   "texture_width" : 0,
-   "texture_height" : 0,
-   "width" : 0,
-   "height" : 0,
-   "u" : 0,
-   "v" : 0,
-}
-```
-|Property        | type   | default          | explanation |
-|----------------|--------|------------------|-------------|
-| file           | string | null             | resource location of the texture |
-| texture_width  | int    | null             | the width of the texture |
-| texture_height | int    | null             | the height of the texture |
-| width          | int    | {texture_width}  | the subsection width of the texture|
-| height         | int    | {texture_height} | the subsection height of the texture|
-| u              | int    | 0                | x offset from top left for subsection |
-| v              | int    | 0                | y offset from top left for subsection |
+- [Textures](##textures)
