@@ -170,3 +170,90 @@ here is the full example
    ]
 }
 ```
+
+# Elements
+here i will go over all the properties and actions available for each element
+
+## Base Renderable
+these properties and actions are available to any element the extends Base Renderable  and has their Deserializer extend Base Renderable Deserializer
+
+### Properties
+|Property    | type    | default |explenation|
+|------------|---------|---------|------------|
+|width       | int     | 0       | the elements width. can use variables and expressions|
+|height      | int     | 0       | the elements height. can use variables and expressions|
+|x           | int     | 0       | the elements x position relative to its parent. can use variables and expressions|
+|y           | int     | 0       | the elements y position relative to is parent. can use variables and expressions|
+|cull        | boolean | false   | if true culls child elemnts outside of its border|
+|visible     | boolean | true    | if true visible if false not |
+|active      | boolean | true    | if false cannot listen to events or be rendered |
+|cull_border | int     | 0       | adds padding around the cull region as to not accidentaly cull borders |
+|scale       | double  | 1       | a scale factor seperate from minecraft scaling.<br>applies to width/height + child position + child width/heigh but not own postition |
+|use_scale   | boolean | true    | if true uses its own custom scale. if false it does not |
+|sticky      | boolean | false   | if true this element maintains its position in the view even after a window resize.<br> do not use on elements that are not a direct child of a view |
+|id          | string  | null    | a unique identifier for this element|
+|class       | string  | null    | the classes of this element seperated by spaces |
+### Complex Properties
+
+```json
+"rotation":{
+   "x" : 0,
+   "y" : 0,
+   "z" : 0
+}
+```
+
+|Property | type | default | explanation |
+|---------|------|---------|-------------|
+|x        | int  | 0       | x rotation. can use variables and expressions |
+|y        | int  | 0       | Y rotation. can use variables and expressions |
+|z        | int  | 0       | z rotation. can use variables and expressions |
+
+### Actions
+
+| Action           | Explanation                                      |
+|------------------|--------------------------------------------------|
+| on_tick          | runs function every tick                         |
+| on_resize        | runs function when screen is resized             |
+| on_scale_changed | runs function when minecraft gui scale is changed|
+
+## Square Renderable
+these properties and actions are available to any element the extends Square renderable and has their Deserializer extend square renderable Deserializer
+
+### Actions
+| Action   | Explanation                                        |
+|----------|----------------------------------------------------|
+| on_hover | runs whenever this element is hovered by the mouse |
+
+## View
+these properties and actions are available to any element the extends View and has their Deserializer extend View Deserializer
+
+### Usage
+```json
+{
+   "type":"easy_gui:view"
+}
+```
+
+### Properties
+|Property              | type    | default |explenation                                           |
+|----------------------|---------|---------|------------------------------------------------------|
+|use_minecraft_scaling | boolean | false   | if true uses minecraft scaling. otherwise disable it |
+
+### Panel and Draggable Panel
+these properties and actions are available to any element the extends Panel and has their Deserializer extend Panel Deserializer
+
+
+### Usage
+```json
+{
+   "type":"easy_gui:panel"
+}
+```
+or
+
+```json
+{
+   "type":"easy_gui:draggable_panel"
+}
+```
