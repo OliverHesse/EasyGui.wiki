@@ -138,7 +138,7 @@ for our button i want to change my active view when i press it. so to do that i 
 ```
 
 and voila it now changes our active view!
-there are alot of actions and functions available to you. and you can find more information on each in the elements respective entry and in the Actions article
+there are alot of actions and functions available to you. and you can find more information on each in the elements respective entry and in the [[Actions|https://github.com/OliverHesse/EasyGui/wiki/Actions]] article
 
 here is the full example
 
