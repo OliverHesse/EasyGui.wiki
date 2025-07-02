@@ -170,6 +170,28 @@ here is the full example
    ]
 }
 ```
+# Complex Properties
+## textures
+```json
+"{texture_key}":{
+   "file" : "{mod_id}:{path}",
+   "texture_width" : 0,
+   "texture_height" : 0,
+   "width" : 0,
+   "height" : 0,
+   "u" : 0,
+   "v" : 0,
+}
+```
+|Property        | type   | default          | explanation |
+|----------------|--------|------------------|-------------|
+| file           | string | null             | resource location of the texture |
+| texture_width  | int    | null             | the width of the texture |
+| texture_height | int    | null             | the height of the texture |
+| width          | int    | {texture_width}  | the subsection width of the texture|
+| height         | int    | {texture_height} | the subsection height of the texture|
+| u              | int    | 0                | x offset from top left for subsection |
+| v              | int    | 0                | y offset from top left for subsection |
 
 # Elements
 here i will go over all the properties and actions available for each element
@@ -220,6 +242,10 @@ these properties and actions are available to any element the extends Base Rende
 ## Square Renderable
 these properties and actions are available to any element the extends Square renderable and has their Deserializer extend square renderable Deserializer
 
+### Extends
+- Base Renderable
+
+
 ### Actions
 | Action   | Explanation                                        |
 |----------|----------------------------------------------------|
@@ -227,6 +253,9 @@ these properties and actions are available to any element the extends Square ren
 
 ## View
 these properties and actions are available to any element the extends View and has their Deserializer extend View Deserializer
+
+### Extends
+- Base Renderable
 
 ### Usage
 ```json
@@ -268,6 +297,10 @@ or
 ## Abstract Scroll Box and Dynamic Scroll Box
 these properties and actions are available to any element the extends Abstract Scroll Box and has their Deserializer extend Abstract Scroll Box Deserializer
 
+### Extends
+- Square Renderable
+- Base Renderable
+
 ### Properties
 |Property         | type    | default   | explanation |
 |-----------------|---------|-----------|-------------|
@@ -286,3 +319,86 @@ these properties and actions are available to any element the extends Abstract S
 | on_click         | runs function every mouse click                  |
 | on_click_release | runs function when mouse is released             |
 | on_scroll        | runs function when mouse is scrolled             |
+
+## Fixed Sized Scroll Box
+these properties and actions are available to any element the extends Fixed Sized Scroll Box and has their Deserializer extend Fixed Sized Scroll Box Deserializer
+### Extends
+- Abstract Scroll Box
+- Square Renderable
+- Base Renderable
+
+### Properties
+|Property         | type    | default | explanation |
+|-----------------|---------|---------|-------------|
+|scroll_height    | double  | 0       | the y scroll limit|
+|scroll_width     | double  | 0       | the x scroll limit|
+
+## Abstract Button
+these properties and actions are available to any element the extends Abstract Button and has their Deserializer extend Abstract Button Deserializer
+### Extends
+- Square Renderable
+- Base Renderable
+
+### Properties
+|Property   | type | default | explanation |
+|-----------|------|---------|-------------|
+|press_time | int  | 10      | the time in ticks the button remains pressed |
+
+### Actions 
+| Action           | Explanation                                      |
+|------------------|--------------------------------------------------|
+| on_click         | runs function every mouse click                  |
+
+## Color Button
+these properties and actions are available to any element the extends Color Button and has their Deserializer extend Color Button Deserializer
+### Extends
+- Abstract Button
+- Square Renderable
+- Base Renderable
+### Properties
+|Property      | type | default  | explanation |
+|--------------|------|----------|-------------|
+|default_color | int  | -6118750 | the default color of the button |
+|hovered_color | int  | -4013374 | the color when the mouse is hovered over it |
+|pressed_color | int  | -7829368 | the color of the button when pressed |
+|focused_color | int  | -6118750 | the color of the button when focused |
+
+## Texture Button
+
+these properties and actions are available to any element the extends Texture Button and has their Deserializer extend Texture Button Deserializer
+### Extends
+- Abstract Button
+- Square Renderable
+- Base Renderable
+
+### Properties
+|Property        | type    | default           | explanation |
+|----------------|---------|-------------------|-------------|
+|default_texture | complex | null              | the resource location of the texture
+|hovered_texture | complex | null              | the resource location of the texture
+|pressed_texture | complex | null              | the resource location of the texture
+|focused_texture | complex | {default_texture} | the resource location of the texture
+
+### Complex Properties
+
+#### Textures
+```json
+"{texture_key}":{
+   "file" : "{mod_id}:{path}",
+   "texture_width" : 0,
+   "texture_height" : 0,
+   "width" : 0,
+   "height" : 0,
+   "u" : 0,
+   "v" : 0,
+}
+```
+|Property        | type   | default          | explanation |
+|----------------|--------|------------------|-------------|
+| file           | string | null             | resource location of the texture |
+| texture_width  | int    | null             | the width of the texture |
+| texture_height | int    | null             | the height of the texture |
+| width          | int    | {texture_width}  | the subsection width of the texture|
+| height         | int    | {texture_height} | the subsection height of the texture|
+| u              | int    | 0                | x offset from top left for subsection |
+| v              | int    | 0                | y offset from top left for subsection |
