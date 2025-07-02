@@ -387,6 +387,7 @@ these properties and actions are available to any element the extends Texture Bu
 ## Toggle Button
 
 these properties and actions are available to any element the extends Toggle Button and has their Deserializer extend Toggle Button Deserializer
+
 ### Extends
 - Abstract Button
 - Square Renderable
@@ -402,3 +403,78 @@ these properties and actions are available to any element the extends Toggle But
 ### Complex Properties
 
 - [Textures](#textures)
+
+## Combo Box 
+these properties and actions are available to any element the extends Combo Box and has their Deserializer extend Combo Box Deserializer
+
+### Extends
+- Square Renderable
+- Base Renderable
+
+### Properties
+|Property         | type        | default   | explanation |
+|-----------------|-------------|-----------|-------------|
+|background_color | int         | -1        | the background color represented as an rgba int|
+|border_color     | int         | -16777216 | the border color represented as an rgba int|
+|border_width     | int         | 1         | the border width in pixels |
+|text_color       | int         | -16777216 | text color as an rgba int |
+|hovered_color    | int         | -6250336  | the color of the hovered entry |
+|default_entry    | int         | 0         | the index of the default entry. 0 indexed |
+| entries         | string list |           | a string list of entries
+
+### Actions
+| Action           | Explanation                                      |
+|------------------|--------------------------------------------------|
+| on_click         | runs function every mouse click                  |
+| on_value_changed | runs function when the selected value changes    |
+
+
+## Text Box
+these properties and actions are available to any element the extends Text Box and has their Deserializer extend Text Box Deserializer
+
+### Extends
+- Square Renderable
+- Base Renderable
+
+### Properties
+|Property              | type        | default   | explanation |
+|----------------------|-------------|-----------|-------------|
+|hint                  | string      | ""        |the text displayed when textbox is unfocused
+|text_color            | int         | 14737632  | text color as an rgba int
+| unfocused_text_color | int         | 7368816   | text color as rgba int when text box is unfocused
+
+### Actions
+| Action           | Explanation                                      |
+|------------------|--------------------------------------------------|
+| on_click         | runs function every mouse click                  |
+| on_value_changed | runs function when the text value changes        |
+| on_click_release | runs function when mouse is released             |
+| on_mouse_drag    | runs function when mouse is dragged              |
+| on_char_typed    | runs function when character is typed            |
+| on_key_pressed   | runs function when a key is pressed              |
+
+
+## Multi Line Text Box
+these properties and actions are available to any element the extends Multi Line Text Box and has their Deserializer extend Multi Line Text Box Deserializer
+### Extends
+- Square Renderable
+- Base Renderable
+
+### Properties
+|Property              | type        | default   | explanation |
+|----------------------|-------------|-----------|-------------|
+|text_color            | int         | 14737632  | text color as an rgba int
+| unfocused_text_color | int         | 7368816   | text color as rgba int when text box is unfocused
+|background_color      | int         | -16777216 | the background color represented as an rgba int|
+|border_color          | int         | -1        | the border color represented as an rgba int|
+|border_width          | int         | 1         | the border width in pixels |
+|border_visible        | boolean     | true      | if false border is not displayed
+
+### Actions
+| Action           | Explanation                                      |
+|------------------|--------------------------------------------------|
+| on_click         | runs function every mouse click                  |
+| on_value_changed | runs function when the text value changes        |
+| on_mouse_drag    | runs function when mouse is dragged              |
+| on_char_typed    | runs function when character is typed            |
+| on_key_pressed   | runs function when a key is pressed              |
