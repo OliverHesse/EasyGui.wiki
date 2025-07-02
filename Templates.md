@@ -171,7 +171,7 @@ here is the full example
 }
 ```
 # Complex Properties
-## textures
+## Textures
 ```json
 "{texture_key}":{
    "file" : "{mod_id}:{path}",
@@ -192,6 +192,22 @@ here is the full example
 | height         | int    | {texture_height} | the subsection height of the texture|
 | u              | int    | 0                | x offset from top left for subsection |
 | v              | int    | 0                | y offset from top left for subsection |
+
+## Rotation
+```json
+"rotation":{
+   "x" : 0,
+   "y" : 0,
+   "z" : 0
+}
+```
+
+|Property | type | default | explanation |
+|---------|------|---------|-------------|
+|x        | int  | 0       | x rotation. can use variables and expressions |
+|y        | int  | 0       | Y rotation. can use variables and expressions |
+|z        | int  | 0       | z rotation. can use variables and expressions |
+
 
 # Elements
 here i will go over all the properties and actions available for each element
@@ -216,21 +232,7 @@ these properties and actions are available to any element the extends Base Rende
 |id          | string  | null    | a unique identifier for this element|
 |class       | string  | null    | the classes of this element seperated by spaces |
 ### Complex Properties
-
-```json
-"rotation":{
-   "x" : 0,
-   "y" : 0,
-   "z" : 0
-}
-```
-
-|Property | type | default | explanation |
-|---------|------|---------|-------------|
-|x        | int  | 0       | x rotation. can use variables and expressions |
-|y        | int  | 0       | Y rotation. can use variables and expressions |
-|z        | int  | 0       | z rotation. can use variables and expressions |
-
+- [Rotation](#rotation)
 ### Actions
 
 | Action           | Explanation                                      |
@@ -374,10 +376,28 @@ these properties and actions are available to any element the extends Texture Bu
 ### Properties
 |Property        | type    | default           | explanation |
 |----------------|---------|-------------------|-------------|
-|default_texture | complex | null              | the resource location of the texture
-|hovered_texture | complex | null              | the resource location of the texture
-|pressed_texture | complex | null              | the resource location of the texture
-|focused_texture | complex | {default_texture} | the resource location of the texture
+|default_texture | texture | null              | the resource location of the texture
+|hovered_texture | texture | null              | the resource location of the texture
+|pressed_texture | texture | null              | the resource location of the texture
+|focused_texture | texture | {default_texture} | the resource location of the texture
+
+### Complex Properties
+
+- [Textures](#textures)
+## Toggle Button
+
+these properties and actions are available to any element the extends Toggle Button and has their Deserializer extend Toggle Button Deserializer
+### Extends
+- Abstract Button
+- Square Renderable
+- Base Renderable
+
+### Properties
+|Property           | type    | default           | explanation |
+|-------------------|---------|-------------------|-------------|
+|background_texture | texture | in_build_texture  | the background texture
+|on_texture         | texture | in_build_texture  | the texture when state is true
+|off_texture        | texture | in_build_texture  | the texture when state is false
 
 ### Complex Properties
 
