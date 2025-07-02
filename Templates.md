@@ -240,7 +240,7 @@ these properties and actions are available to any element the extends View and h
 |----------------------|---------|---------|------------------------------------------------------|
 |use_minecraft_scaling | boolean | false   | if true uses minecraft scaling. otherwise disable it |
 
-### Panel and Draggable Panel
+## Panel and Draggable Panel
 these properties and actions are available to any element the extends Panel and has their Deserializer extend Panel Deserializer
 
 
@@ -257,3 +257,32 @@ or
    "type":"easy_gui:draggable_panel"
 }
 ```
+
+### Properties
+|Property         | type | default  | explanation |
+|-----------------|------|----------|-------------|
+|background_color | int  | -7631989 | the background color represented as an rgba int|
+|border_color     | int  | -3750202 | the border color represented as an rgba int|
+|border_width     | int  | 2        | the border width in pixels |
+
+## Abstract Scroll Box and Dynamic Scroll Box
+these properties and actions are available to any element the extends Abstract Scroll Box and has their Deserializer extend Abstract Scroll Box Deserializer
+
+### Properties
+|Property         | type    | default   | explanation |
+|-----------------|---------|-----------|-------------|
+|background_color | int     | -16777216 | the background color represented as an rgba int|
+|border_color     | int     | -8026747  | the border color represented as an rgba int|
+|border_width     | int     | 1         | the border width in pixels |
+|border_visible   | boolean | true      | if false border is not visible|
+|scroll_bar_color | int     | -8026747  | the scroll bar color represented as an rgba int|
+|scroll_bar_width | int     | 2         | the scroll bar width in pixels |
+|cull             | boolean | true      | same property differnt default |
+
+### Actions
+
+| Action           | Explanation                                      |
+|------------------|--------------------------------------------------|
+| on_click         | runs function every mouse click                  |
+| on_click_release | runs function when mouse is released             |
+| on_scroll        | runs function when mouse is scrolled             |
