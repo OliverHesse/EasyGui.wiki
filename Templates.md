@@ -509,3 +509,15 @@ these properties and actions are available to any element the extends Label and 
 
 - [Text](#text)
 
+## Progress Bar
+these properties and actions are available to any element the extends Progress Barand has their Deserializer extend Progress Bar Deserializer
+
+### Properties
+|Property              | type        | default   | explanation |
+|----------------------|-------------|-----------|-------------|
+|background_texture    | texture     | null      |the background of the progress bar|
+|progress_texture      | texture     | required  |the texture of the bar
+|is_vertical           | boolean     | false     | is the progress done down/up or left/right
+### Complex Properties
+
+- [Textures](#textures)
