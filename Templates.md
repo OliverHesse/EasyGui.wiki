@@ -209,6 +209,20 @@ here is the full example
 |z        | int  | 0       | z rotation. can use variables and expressions |
 
 
+## Label
+```json
+"rotation":{
+   "type" : "literal",
+   "data" :"{mod_id}:{file_path}"
+}
+```
+
+|Property | type    | default  | explanation |
+|---------|---------|----------|-------------|
+|type     | string  | required | the type of component this is. 1 of 3. literal,key,key_bind |
+|data     | string  | required | either the string literal or the path|
+
+
 # Elements
 here i will go over all the properties and actions available for each element
 
