@@ -508,6 +508,16 @@ does not have a width or height property. that is set through the texture width 
 ## Label
 these properties and actions are available to any element the extends Label and has their Deserializer extend Label Deserializer
 
+### Properties
+
+does not have a width or height property. that is set through background/progress texture(bigger of the 2)
+
+|Property              | type        | default   | explanation |
+|----------------------|-------------|-----------|-------------|
+|text                  | text        | null      | the text to be displayed|
+|text_color            | int         | -16777216 | the color of the text in rgba int
+|centered              | boolean     | false     | if true the string is rendered from its center rather than top left.(only applys to rendered text)
+
 ### Complex Properties
 
 - [Text](#text)
