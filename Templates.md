@@ -496,6 +496,9 @@ these properties and actions are available to any element the extends Multi Line
 ## Image
 these properties and actions are available to any element the extends Image and has their Deserializer extend Image Deserializer
 
+### Extends
+- Base Renderable
+
 ### Properties
 does not have a width or height property. that is set through the texture width and height
 
@@ -507,6 +510,11 @@ does not have a width or height property. that is set through the texture width 
 
 ## Label
 these properties and actions are available to any element the extends Label and has their Deserializer extend Label Deserializer
+
+
+### Extends
+- Base Renderable
+
 
 ### Properties
 
@@ -524,6 +532,11 @@ does not have a width or height property. that is set through background/progres
 
 ## Progress Bar
 these properties and actions are available to any element the extends Progress Barand has their Deserializer extend Progress Bar Deserializer
+
+
+### Extends
+- Base Renderable
+
 
 ### Properties
 
