@@ -496,6 +496,9 @@ these properties and actions are available to any element the extends Multi Line
 ## Image
 these properties and actions are available to any element the extends Image and has their Deserializer extend Image Deserializer
 
+### Properties
+does not have a width or height property. that is set through the texture width and height
+
 ### Complex Properties
 
 - [Textures](#textures)
@@ -513,6 +516,9 @@ these properties and actions are available to any element the extends Label and 
 these properties and actions are available to any element the extends Progress Barand has their Deserializer extend Progress Bar Deserializer
 
 ### Properties
+
+does not have a width or height property. that is set through background/progress texture(bigger of the 2)
+
 |Property              | type        | default   | explanation |
 |----------------------|-------------|-----------|-------------|
 |background_texture    | texture     | null      |the background of the progress bar|
