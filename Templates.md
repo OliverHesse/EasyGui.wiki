@@ -209,7 +209,7 @@ here is the full example
 |z        | int  | 0       | z rotation. can use variables and expressions |
 
 
-## Label
+## Text
 ```json
 "rotation":{
    "type" : "literal",
