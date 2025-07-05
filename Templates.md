@@ -492,3 +492,20 @@ these properties and actions are available to any element the extends Multi Line
 | on_mouse_drag    | runs function when mouse is dragged              |
 | on_char_typed    | runs function when character is typed            |
 | on_key_pressed   | runs function when a key is pressed              |
+
+## Image
+these properties and actions are available to any element the extends Image and has their Deserializer extend Image Deserializer
+
+### Complex Properties
+
+- [Textures](#textures)
+
+
+
+## Label
+these properties and actions are available to any element the extends Label and has their Deserializer extend Label Deserializer
+
+### Complex Properties
+
+- [Text](#text)
+
